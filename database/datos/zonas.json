@@ -1,0 +1,122 @@
+[
+  {
+    "nombre": "3 DE OCTUBRE",
+    "sigla": "OCT",
+    "distrito_id": 1806
+  },
+  {
+    "nombre": "ALFONSO UGARTE",
+    "sigla": "ALU",
+    "distrito_id": 1798
+  },
+  {
+    "nombre": "BANDA DE SHILCAYO",
+    "sigla": "BSH",
+    "distrito_id": 1806
+  },
+  {
+    "nombre": "CACATACHI",
+    "sigla": "CAC",
+    "distrito_id": 1800
+  },
+  {
+    "nombre": "CAMPUS UCV",
+    "sigla": "UCV",
+    "distrito_id": 1807
+  },
+  {
+    "nombre": "CHONTAMUYO",
+    "sigla": "CHO",
+    "distrito_id": 1806
+  },
+  {
+    "nombre": "CIRO ALEGRIA",
+    "sigla": "CIA",
+    "distrito_id": 1807
+  },
+  {
+    "nombre": "COLEGIOS",
+    "sigla": "COL",
+    "distrito_id": 1798
+  },
+  {
+    "nombre": "JUAN GUERRA",
+    "sigla": "JUG",
+    "distrito_id": 1805
+  },
+  {
+    "nombre": "LA FLORESTA",
+    "sigla": "FLO",
+    "distrito_id": 1806
+  },
+  {
+    "nombre": "LA PLANICIE",
+    "sigla": "PLA",
+    "distrito_id": 1807
+  },
+  {
+    "nombre": "LAMAS",
+    "sigla": "LAM",
+    "distrito_id": 1763
+  },
+  {
+    "nombre": "LAS PALMAS",
+    "sigla": "PAL",
+    "distrito_id": 1806
+  },
+  {
+    "nombre": "LAS SOMBRILLAS",
+    "sigla": "SOM",
+    "distrito_id": 1807
+  },
+  {
+    "nombre": "MIRADOR CUMBAZA",
+    "sigla": "MIC",
+    "distrito_id": 1807
+  },
+  {
+    "nombre": "MORALES",
+    "sigla": "MOR",
+    "distrito_id": 1807
+  },
+  {
+    "nombre": "NADINE HEREDIA",
+    "sigla": "NAH",
+    "distrito_id": 1806
+  },
+  {
+    "nombre": "PALMERAS DEL GOLF",
+    "sigla": "PAG",
+    "distrito_id": 1800
+  },
+  {
+    "nombre": "PARQUE RESIDENCIAL",
+    "sigla": "PAR",
+    "distrito_id": 1798
+  },
+  {
+    "nombre": "RESIDENCIAL LOS SAUCES",
+    "sigla": "SAU",
+    "distrito_id": 1806
+  },
+  {
+    "nombre": "RUMISAPA",
+    "sigla": "RUM",
+    "distrito_id": 1769
+  },
+  {
+    "nombre": "SANTA ANITA",
+    "sigla": "SAN",
+    "distrito_id": 1807
+  },
+  {
+    "nombre": "TARAPOTO",
+    "sigla": "TPP",
+    "distrito_id": 1798
+  },
+  {
+    "nombre": "TORRES DE QUINILLA",
+    "sigla": "TOQ",
+    "distrito_id": 1798
+  }
+]
