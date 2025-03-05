@@ -17,4 +17,3 @@ class NodoCollection extends ResourceCollection
         return $this->collection->toArray();
     }
 }
-

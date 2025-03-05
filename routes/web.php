@@ -60,16 +60,25 @@ Route::middleware(['auth:sanctum',config('jetstream.auth_session'),'verified'])-
 
     Route::get('/naps/export', [NapController::class, 'export'])->name('naps.export');
 
-    Route::get('/dni/{dni}',function($dni){
-        $response=\Illuminate\Support\Facades\Http::get('https://tecnotrends.pe/api_dni/index.php?dni='.$dni);
-        return $response->json();
-    });
-    Route::get('/ruc/{ruc}',function($ruc){
-        $response=\Illuminate\Support\Facades\Http::get('https://tecnotrends.pe/padron_sunat/?ruc='.$ruc);
-        return $response->json();
+    Route::get('/dni/{dni}', function ($dni) {
+        try {
+            $response = \Illuminate\Support\Facades\Http::get('https://tecnotrends.pe/api_dni/index.php?dni=' . $dni);
+            return $response->json();
+        } catch (\Exception $e) {
+            return response()->json(['error' => 'Failed to fetch DNI data'], 500);
+        }
     });
 
-    Route::post('/filtrar-residencias', [Coleccion_fotoController::class, 'getResidenciasByDocumento'])->name('filtrar-residencias');
+    Route::get('/ruc/{ruc}', function ($ruc) {
+        try {
+            $response = \Illuminate\Support\Facades\Http::get('https://tecnotrends.pe/padron_sunat/?ruc=' . $ruc);
+            return $response->json();
+        } catch (\Exception $e) {
+            return response()->json(['error' => 'Failed to fetch RUC data'], 500);
+        }
+    });
+
+    Route::post('/filtrar-residencias', [ResidenciaController::class, 'getResidenciasByDocumento'])->name('filtrar-residencias');
 
     Route::get('/get-next-correlativo/{nodoId}', [InstalacionController::class, 'getNextCorrelativo'])->name('get-next-correlativo');
 
@@ -80,14 +89,12 @@ Route::middleware(['auth:sanctum',config('jetstream.auth_session'),'verified'])-
 
     Route::get('/mapas', [MapasController::class, 'index'])->name('mapas.index');
 
-    Route::get('/ventas', [VentaController::class, 'create'])->name('ventas.create');
+    //Route::get('/ventas', [VentaController::class, 'create'])->name('ventas.create');
 
     Route::get('/ventas/create', [VentaController::class, 'create'])->name('ventas.create');
     Route::post('/ventas', [VentaController::class, 'store'])->name('ventas.store');
     Route::post('/ventas/check-numero-documento', [VentaController::class, 'checkNumeroDocumento']);
     Route::post('/ventas/update-persona', [VentaController::class, 'updatePersona'])->name('ventas.updatePersona');
-
-    Route::put('/coleccion_fotos/{coleccion_foto}', [Coleccion_FotoController::class, 'update'])->name('coleccion_fotos.update');
 
     Route::Resource('/provincias/{departmentId}', ProvinciaController::class, ['only' => ['index']]);
     Route::Resource('/distritos/{provinceId}', DistritoController::class, ['only' => ['index']]);
