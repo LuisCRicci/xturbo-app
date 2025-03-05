@@ -18,8 +18,6 @@ class ApiNodoController extends Controller
     {
         $nodos = Nodo::latest('id')->paginate(self::ITEMS_PER_PAGE);
 
-
-        /*
         if ($request->has('buscador')) {
             $searchTerms = "%{$request->query('buscador')}%";
             $nodos = Nodo::where(function ($query) use ($searchTerms) {
@@ -30,31 +28,9 @@ class ApiNodoController extends Controller
                       ->orWhere('created_at', 'like', $searchTerms)
                       ->orWhere('updated_at', 'like', $searchTerms);
             })->latest('id')->paginate(self::ITEMS_PER_PAGE)->appends($request->except('page'));
-
-
         }
-        */
-        $query = Nodo::query();
-
-        if ($request->filled('buscador')) {
-            $searchTerms = "%{$request->query('buscador')}%";
-            $query->where(function ($q) use ($searchTerms) {
-                $q->where('nombre', 'like', $searchTerms)
-                ->orWhere('codigo_interno', 'like', $searchTerms)
-                ->orWhere('inicio_correlativo', 'like', $searchTerms)
-                ->orWhere('codigo_correlativo', 'like', $searchTerms)
-                ->orWhere('created_at', 'like', $searchTerms)
-                ->orWhere('updated_at', 'like', $searchTerms);
-            });
-        }
-
         //return response()->json($nodos);
         //return NodoResource::collection($nodos);
-       ////// return response()->json(new NodoCollection($nodos));
-       if ($nodos->isEmpty()) {
-            return response()->json(['message' => 'No hay nodos disponibles.'], 200);
-        }
-
         return response()->json(new NodoCollection($nodos));
     }
     public function store(NodoRequest $request):JsonResponse
@@ -106,4 +82,3 @@ class ApiNodoController extends Controller
         }
     }
 }
-
