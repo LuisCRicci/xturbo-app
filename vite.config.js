@@ -7,7 +7,7 @@ import vue from '@vitejs/plugin-vue';
 export default defineConfig({
 
     //config para acceso publico y privado new
-   server: { host: '192.168.1.103' },
+   server: { host: '192.168.1.102' },
 
     plugins: [
         laravel({

@@ -6,6 +6,8 @@ use App\Http\Controllers\Controller;
 use Illuminate\Http\Request;
 use App\Models\Medio_Venta;
 use App\Http\Requests\Medio_ventaRequest;
+use App\Http\Resources\Medio_ventaResource;
+use App\Http\Resources\Medio_ventaCollection;
 use Illuminate\Support\Facades\Validator;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Http\JsonResponse;
@@ -61,7 +63,6 @@ class ApiMedio_ventaController extends Controller
             ]
         ]);
     }
-
     /**
      * Store a newly created resource in storage.
      * @param Medio_ventaRequest $request
@@ -85,7 +86,6 @@ class ApiMedio_ventaController extends Controller
             ]
         ], 201);
     }
-
     /**
      * Display the specified resource.
      */

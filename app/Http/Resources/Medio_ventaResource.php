@@ -17,9 +17,9 @@ class Medio_ventaResource extends JsonResource
         return [
             'id' => $this->id,
             'nombre' => $this->nombre,
-            'codigo' => $this->codigo_interno,
-            'contacto_cel' => $this->inicio_correlativo,
-            'estado' => $this->codigo_correlativo,
+            'codigo' => $this->codigo,
+            'contacto_cel' => $this->contacto_cel,
+            'estado' => $this->estado,
             'created_at' => $this->created_at->format('Y-m-d H:i:s'),
             'updated_at' =>$this->updated_at->format('Y-m-d H:i:s'),
             // Otras propiedades adicionales

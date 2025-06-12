@@ -8,7 +8,6 @@ use App\Models\Nodo;
 use App\Http\Requests\NodoRequest;
 use Illuminate\Http\JsonResponse;
 use App\Http\Resources\NodoResource;
-use Illuminate\Http\Resources\Json\JsonResource;
 use App\Http\Resources\NodoCollection;
 
 class ApiNodoController extends Controller

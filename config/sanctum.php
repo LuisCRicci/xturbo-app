@@ -17,7 +17,7 @@ return [
 
     'stateful' => explode(',', env('SANCTUM_STATEFUL_DOMAINS', sprintf(
         '%s%s',
-        '192.168.1.103:8000',
+        '192.168.1.102:8000',
         Sanctum::currentApplicationUrlWithPort()
     ))),
 
