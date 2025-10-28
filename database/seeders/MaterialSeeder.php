@@ -19,7 +19,7 @@ class MaterialSeeder extends Seeder
             ['name' => 'router', 'unidad_medida' => 'unidad',  'descripcion' => 'interiores', 'precio' => 50.0],
             ['name' => 'fibra', 'unidad_medida' => 'metro',  'descripcion' => 'exteriores', 'precio' => 5.0],
             ['name' => 'patchcor', 'unidad_medida' => 'unidad',  'descripcion' => 'union interior', 'precio' => 30.0],
-            ['name' => 'trensado', 'unidad_medida' => 'metro',  'descripcion' => 'interior', 'precio' => 1.5],
+            ['name' => 'cable', 'unidad_medida' => 'metro',  'descripcion' => 'interior', 'precio' => 1.5],
         ];
 
         foreach ($materials as $material) {

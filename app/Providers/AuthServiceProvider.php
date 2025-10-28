@@ -22,7 +22,7 @@ class AuthServiceProvider extends ServiceProvider
     public function boot(): void
     {
         Gate::before(function ($user, $ability) {
-            return $user->email === 'admin@xturboteam.com' ?? null;
+            return $user->email === 'admin@team.com' ?? null;
         });
     }
 }

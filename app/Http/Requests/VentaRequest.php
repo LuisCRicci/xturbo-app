@@ -44,10 +44,10 @@ class VentaRequest extends FormRequest
             'residencias.*.tipo' => ['required', 'string', 'max:50'],
             'residencias.*.latitud' => ['required','numeric','max:90', 'min:-90'],
             'residencias.*.longitud' => ['required','numeric', 'max:180', 'min:-180'],
-            'residencias.*.uri_foto_doc_frente' => ['nullable', 'file', 'mimes:jpg,jpeg,png', 'max:10240'],
-            'residencias.*.uri_foto_doc_dorso' => ['nullable', 'file', 'mimes:jpg,jpeg,png', 'max:10240'],
-            'residencias.*.uri_foto_recibo' => ['nullable', 'file', 'mimes:jpg,jpeg,png' , 'max:10240'],
-            'residencias.*.uri_foto_fachada' => ['nullable', 'file', 'mimes:jpg,jpeg,png','max:10240'],
+            'residencias.*.uri_foto_doc_frente' => ['nullable', 'file', 'mimes:jpg,jpeg, png', 'max:10240'],
+            'residencias.*.uri_foto_doc_dorso' => ['nullable', 'file', 'mimes:jpg,jpeg, png', 'max:10240'],
+            'residencias.*.uri_foto_recibo' => ['nullable', 'file', 'mimes:jpg,jpeg, png', 'max:10240'],
+            'residencias.*.uri_foto_fachada' => ['nullable', 'file', 'mimes:jpg,jpeg, png','max:10240'],
         ];
     }
 

@@ -35,10 +35,10 @@ class ResidenciaRequest extends FormRequest
             'latitud' => ['required','numeric','max:90', 'min:-90'],
             'longitud' => ['required','numeric', 'max:180', 'min:-180'],
             'medio_venta_id' => ['required', 'integer', 'exists:medio__ventas,id'],
-            'uri_foto_doc_frente' => ['nullable', 'file', 'mimes:jpg,jpeg,png,gif,svg', 'max:10240'],
-            'uri_foto_doc_dorso' => ['nullable', 'file', 'mimes:jpg,jpeg,png,gif,svg', 'max:10240'],
-            'uri_foto_recibo' => ['nullable', 'file', 'mimes:jpg,jpeg,png,gif,svg', 'max:10240'],
-            'uri_foto_fachada' => ['nullable', 'file', 'mimes:jpg,jpeg,png,gif,svg', 'max:10240'],
+            'uri_foto_doc_frente' => ['nullable', 'file', 'mimes:jpg,jpeg, png ,gif,svg', 'max:10240'],
+            'uri_foto_doc_dorso' => ['nullable', 'file', 'mimes:jpg,jpeg, png ,gif,svg', 'max:10240'],
+            'uri_foto_recibo' => ['nullable', 'file', 'mimes:jpg,jpeg, png ,gif,svg', 'max:10240'],
+            'uri_foto_fachada' => ['nullable', 'file', 'mimes:jpg,jpeg, png ,gif,svg', 'max:10240'],
         ];
     }
 

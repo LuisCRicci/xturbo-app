@@ -18,43 +18,43 @@ class UserSeeder extends Seeder
     public function run(): void
     {
         $admin = User::create([
-            'name' => 'Brucce',
-            'email' => 'admin@xturboteam.com',
+            'name' => 'Bruce',
+            'email' => 'admin@team.com',
             'password' => bcrypt('p455w0rd'),
         ]);
         $admin->assignRole('admin');
 
         $admin = User::create([
             'name' => 'Leandro',
-            'email' => 'admin1@xturboteam.com',
+            'email' => 'admin1@team.com',
             'password' => bcrypt('p455w0rd'),
         ]);
         $admin->assignRole('admin');
 
         $admin = User::create([
-            'name' => 'Jorge C.',
-            'email' => 'admin2@xturboteam.com',
+            'name' => 'Jorge.',
+            'email' => 'admin2@team.com',
             'password' => bcrypt('p455w0rd'),
         ]);
         $admin->assignRole('admin');
 
         $tecnicobase = User::create([
             'name' => 'Jason',
-            'email' => 'tecnicobase@xturboteam.com',
+            'email' => 'tecnicobase@team.com',
             'password' => bcrypt('base'),
         ]);
         $tecnicobase->assignRole('tecnicobase');
 
         $tecnicocampo = User::create([
             'name' => 'Jerry',
-            'email' => 'tecnicocampo@xturboteam.com',
+            'email' => 'tecnicocampo@team.com',
             'password' => bcrypt('campo'),
         ]);
         $tecnicocampo->assignRole('tecnicocampo');
 
         $vendedor = User::create([
-            'name' => 'nombre vendedor',
-            'email' => 'vendedor@xturboteam.com',
+            'name' => 'Susan',
+            'email' => 'vendedor@team.com',
             'password' => bcrypt('vendedor'),
         ]);
         $vendedor->assignRole('vendedor');
